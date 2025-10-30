@@ -1,0 +1,5 @@
+{
+  "name": "Adaptive AI Tutor",
+  "description": "An AI-powered tutor that creates a personalized learning roadmap for any topic. It interviews you to understand your goals and learning style, then builds a tailored plan with lessons, quizzes, and projects, adapting as you progress.",
+  "requestFramePermissions": []
+}
